@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mila Yomit</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Decoration: the Hebrew alphabet -->
+    <div id="alphabet" dir="rtl">א ב ג ד ה ו ז ח ט י כ ל מ נ ס ע פ צ ק ר ש ת</div>
+
+    <h1>Mila <span id="title-accent">Yomit</span></h1>
+
+    <!-- Screen 1: ask for the topic -->
+    <div id="topic-screen">
+        <p id="subtitle">One Hebrew word a day</p>
+        <p id="last-topic"></p>
+        <input type="text" id="topic-input" placeholder="What topic are you learning?">
+        <button id="get-word-btn">Get my word →</button>
+        <p id="result"></p>
+    </div>
+
+    <!-- Screen 2: the word card (hidden at the start) -->
+    <div id="word-card" hidden>
+        <div class="card-top">
+            <span id="card-topic">food</span>
+            <span id="card-date">23 Dec 2026</span>
+        </div>
+
+        <p id="card-hebrew" dir="rtl">לחם</p>
+        <p id="card-meaning">lechem · bread</p>
+
+        <p id="card-example" dir="rtl">אני אוכל לחם בבוקר</p>
+        <p id="card-example-meaning">I eat bread in the morning</p>
+        <p id="card-known"></p>
+
+        <div class="card-buttons">
+            <button class="outline-btn" id="listen-word-btn">▶ Word</button>
+            <button class="outline-btn" id="listen-sentence-btn">▶ Sentence</button>
+            <button id="know-btn">I know it</button>
+        </div>
+
+        <button id="back-btn">← New topic</button>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

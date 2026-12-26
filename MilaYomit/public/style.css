@@ -1,0 +1,272 @@
+/* My colors, saved in one place */
+:root {
+    --background: #0D0D0D;
+    --copper: #AF6E4D;
+    --copper-light: #C27E5B;
+    --title: #FFFFFF;
+    --soft-text: #BDB2AB;
+    --box-bg: #1A1512;
+    --box-border: #4A3226;
+    --placeholder: #8C7C72;
+    --button-text: #1A0F0A;
+}
+
+/* The whole page: everything centered on the screen */
+body {
+    background-color: var(--background);
+    font-family: 'Varela Round', sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 100px 20px 40px;
+    min-height: 100vh;
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* The alphabet decoration: pinned to the top of the page */
+#alphabet {
+    position: absolute;
+    top: 32px;
+    left: 0;
+    right: 0;
+    color: var(--box-border);
+    font-size: 22px;
+    letter-spacing: 10px;
+}
+
+/* Title: big, on two lines */
+h1 {
+    color: var(--title);
+    font-size: clamp(56px, 8vw, 110px);
+    font-weight: normal;
+    line-height: 1;
+    margin: 0 0 12px;
+}
+
+/* "Yomit" in copper, on its own line */
+#title-accent {
+    color: var(--copper);
+    display: block;
+}
+
+/* While the word card is shown: a smaller title on one line */
+body:has(#word-card:not([hidden])) h1 {
+    font-size: 40px;
+    margin-bottom: 24px;
+}
+
+body:has(#word-card:not([hidden])) #title-accent {
+    display: inline;
+}
+
+/* All paragraphs */
+p {
+    color: var(--soft-text);
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+/* Screen 1 never gets too wide */
+#topic-screen {
+    width: 100%;
+    max-width: 520px;
+}
+
+/* "One Hebrew word a day" */
+#subtitle {
+    margin: 0 0 32px;
+}
+
+/* Text box: wide pill */
+#topic-input {
+    background-color: var(--box-bg);
+    border: 1px solid var(--box-border);
+    border-radius: 999px;
+    padding: 16px 26px;
+    font-size: 18px;
+    font-family: inherit;
+    color: var(--title);
+    width: 100%;
+    box-sizing: border-box;
+    display: block;
+    margin: 0 auto 18px;
+}
+
+/* Gray hint text inside the box */
+#topic-input::placeholder {
+    color: var(--placeholder);
+}
+
+/* When you click inside the box */
+#topic-input:focus {
+    outline: none;
+    border-color: var(--copper);
+}
+
+/* Button: smaller than the text box */
+#get-word-btn {
+    background-color: var(--copper);
+    color: var(--button-text);
+    border: none;
+    border-radius: 999px;
+    padding: 13px 36px;
+    font-size: 17px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* When the mouse is over the button */
+#get-word-btn:hover {
+    background-color: var(--copper-light);
+}
+
+#get-word-btn:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+/* Safety rule: anything with "hidden" is really hidden */
+[hidden] {
+    display: none !important;
+}
+
+/* The card */
+#word-card {
+    background-color: #141110;
+    border: 1px solid var(--box-border);
+    border-radius: 16px;
+    width: 100%;
+    max-width: 540px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 32px 40px;
+}
+
+/* Top row: topic on the left, date on the right */
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+#card-topic {
+    color: var(--copper);
+    border: 1px solid var(--box-border);
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 16px;
+}
+
+#card-date {
+    color: var(--placeholder);
+    font-size: 16px;
+}
+
+/* The Hebrew word: the star of the card */
+#card-hebrew {
+    color: var(--title);
+    font-size: 68px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+#card-meaning {
+    color: var(--soft-text);
+    font-size: 20px;
+    margin: 6px 0 24px;
+}
+
+#card-example {
+    color: var(--title);
+    font-size: 24px;
+    margin: 0;
+}
+
+#card-example-meaning {
+    color: var(--placeholder);
+    font-size: 16px;
+    margin: 6px 0 24px;
+}
+
+#card-known {
+    color: var(--copper);
+    font-size: 16px;
+    margin: 0 0 20px;
+}
+
+#card-known:empty {
+    display: none;
+}
+
+/* The row of 3 buttons */
+.card-buttons {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Listen buttons: copper outline pills */
+.outline-btn {
+    background-color: transparent;
+    color: var(--copper);
+    border: 1.5px solid var(--copper);
+    border-radius: 999px;
+    padding: 11px 22px;
+    font-size: 17px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.outline-btn:hover {
+    background-color: var(--copper);
+    color: var(--button-text);
+}
+
+/* "I know it": the main button, filled copper */
+#know-btn {
+    background-color: var(--copper);
+    color: var(--button-text);
+    border: none;
+    border-radius: 999px;
+    padding: 11px 24px;
+    font-size: 17px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+#know-btn:hover {
+    background-color: var(--copper-light);
+}
+
+#know-btn:disabled {
+    opacity: 0.5;
+    cursor: wait;
+}
+
+/* Back button: quiet text button */
+#back-btn {
+    background-color: transparent;
+    border: none;
+    color: var(--placeholder);
+    font-size: 17px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+#back-btn:hover {
+    color: var(--copper);
+}
+
+/* "Last topic: ..." */
+#last-topic {
+    color: var(--copper);
+    font-size: 14px;
+    margin-bottom: 8px;
+}

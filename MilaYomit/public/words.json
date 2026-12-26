@@ -1,0 +1,26 @@
+{
+  "food": [
+    { "hebrew": "לחם", "say": "lechem", "meaning": "bread",
+      "example": "אני אוכל לחם בבוקר", "exampleMeaning": "I eat bread in the morning" },
+    { "hebrew": "מים", "say": "mayim", "meaning": "water",
+      "example": "אני שותה הרבה מים", "exampleMeaning": "I drink a lot of water" },
+    { "hebrew": "תפוח", "say": "tapuach", "meaning": "apple",
+      "example": "התפוח הזה מתוק", "exampleMeaning": "This apple is sweet" }
+  ],
+  "travel": [
+    { "hebrew": "מטוס", "say": "matos", "meaning": "airplane",
+      "example": "המטוס ממריא בשעה שמונה", "exampleMeaning": "The plane takes off at eight" },
+    { "hebrew": "מלון", "say": "malon", "meaning": "hotel",
+      "example": "המלון קרוב לים", "exampleMeaning": "The hotel is close to the sea" },
+    { "hebrew": "כרטיס", "say": "kartis", "meaning": "ticket",
+      "example": "קניתי כרטיס לאילת", "exampleMeaning": "I bought a ticket to Eilat" }
+  ],
+  "animals": [
+    { "hebrew": "כלב", "say": "kelev", "meaning": "dog",
+      "example": "הכלב שלי אוהב לשחק", "exampleMeaning": "My dog loves to play" },
+    { "hebrew": "חתול", "say": "chatul", "meaning": "cat",
+      "example": "החתול ישן על הספה", "exampleMeaning": "The cat sleeps on the sofa" },
+    { "hebrew": "ציפור", "say": "tsipor", "meaning": "bird",
+      "example": "הציפור שרה בבוקר", "exampleMeaning": "The bird sings in the morning" }
+  ]
+}
